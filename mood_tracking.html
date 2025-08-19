@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood Tracking</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script> 
+
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #fff9fa;
+      margin: 0;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #7c2ae8;
+      margin-bottom: 30px;
+    }
+
+    .mood-options {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .mood {
+      font-size: 40px;
+      padding: 20px;
+      border: 2px solid transparent;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .mood:hover, .mood.selected {
+      border-color: #7c2ae8;
+      background-color: #f3e8ff;
+    }
+
+    textarea {
+      width: 80%;
+      max-width: 500px;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      resize: vertical;
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <h1>How are you feeling today?</h1>
+
+  <div class="mood-options">
+    <div class="mood">😊</div>
+    <div class="mood">😔</div>
+    <div class="mood">😠</div>
+    <div class="mood">😨</div>
+    <div class="mood">😐</div>
+  </div>
+
+  <textarea rows="4" placeholder="Want to share more about your day?"></textarea>
+<div class="button-group">
+  <button class="mood-button">Submit Mood</button>
+  <button class="mood-button" id="view-history-btn">View Mood History 📅</button>
+
+</div>
+
+<div class="modal" id="history-modal">
+  <div class="modal-content calendar-box">
+    <span class="close-btn" id="close-history">&times;</span>
+    <h3>Mood History</h3>
+    <div id="calendar">
+      <!-- Calendar grid will be generated here -->
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>

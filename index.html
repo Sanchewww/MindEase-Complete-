@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mental Wellness</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <div class="logo-circle">ME!</div>
+        <span class="logo-text">MindEase</span>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">More About Us</a></li>
+        </ul>
+        <button class="signin-btn">Sign In</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-img">
+      <img src="front-illustration.jpg" alt="Mental Health Image">
+    </div>
+    <div class="hero-text">
+      <h1>Curated for all your Emotional Needs</h1>
+      <p>Let’s find the path to a peaceful life together</p>
+    </div>
+  </section>
+
+  <!-- Sign In/Up Modal -->
+  <div class="modal" id="signin-modal">
+    <div class="modal-content">
+      <span class="close-btn" id="close-modal">&times;</span>
+
+      <div class="form-toggle">
+        <button id="show-signin" class="active">Sign In</button>
+        <button id="show-signup">Sign Up</button>
+      </div>
+
+      <div class="form-container" id="signin-form">
+        <h2>Welcome Back</h2>
+        <button class="google-btn">Sign in with Google</button>
+        <p>or use your account</p>
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <a href="#">Forgot your password?</a>
+        <button class="signin-submit">Sign In</button>
+      </div>
+
+      <div class="form-container" id="signup-form" style="display:none;">
+        <h2>Hello, Friend!</h2>
+        <p>Enter your details and start your journey with us</p>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button class="signin-submit">Sign Up</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features Intro Section -->
+  <section class="features-intro">
+    <div class="quote-box">
+      <p class="quote-text">
+        "The greatest revolution of our generation is the discovery that human beings,
+        by changing the inner attitudes of their minds, can change the outer aspects of their lives."
+      </p>
+      <p class="quote-author">— <span>William James</span></p>
+    </div>
+
+    <div class="features-heading">
+      <h2>How We Support Your Wellbeing 🥰</h2>
+      <p>Simple, gentle tools designed with your mental health in mind</p>
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section class="features-grid">
+    <a href="mood_tracking.html" style="text-decoration: none; color: inherit;">
+  <div class="feature-card">
+    <div class="feature-icon" style="background-color: #5c9eff;">
+      <i class="fas fa-chart-line"></i>
+    </div>
+    <h3>Mood Tracking 📊</h3>
+    <p>Log your daily emotions with our gentle mood tracker and discover patterns in your mental health journey.</p>
+  </div>
+</a>
+
+
+<div class="feature-card journal-card">
+  <div class="feature-icon" style="background-color: #4cd964;">
+    <i class="fas fa-book-open"></i>
+  </div>
+  <h3>Private Journal 📝</h3>
+  <p>Express your thoughts in a safe, private space designed for reflection, growth, and emotional processing.</p>
+</div>
+
+
+<div class="feature-card" id="ai-music-btn">
+  <div class="feature-icon" style="background-color: #f39c12;">
+    <i class="fas fa-music"></i>
+  </div>
+  <h3>AI Music Therapy 🎧</h3>
+  <p>Let AI curate a playlist for your mood. Choose a vibe and relax with your personalized tracks!</p>
+</div>
+
+
+    <div class="feature-card">
+      <div class="feature-icon" style="background-color: #f857a6;">
+        <i class="fas fa-comments"></i>
+      </div>
+      <h3>AI Therapist Chat 🤖</h3>
+      <p>Talk through your thoughts in a supportive, judgment-free zone powered by conversational AI.</p>
+    </div>
+
+    <div class="feature-card blog-btn">
+  <div class="feature-icon" style="background-color: #ffa500;">
+    <i class="fas fa-book"></i>
+  </div>
+  <h3>Wellness Blog & Resources 📚</h3>
+  <p>Articles about mindfulness, emotional well-being, self-care tips, and professional mental health resources.</p>
+</div>
+
+
+   <div class="feature-card crisis-btn">
+  <div class="feature-icon" style="background-color: #ff416c;">
+    <i class="fas fa-shield-alt"></i>
+  </div>
+  <h3>Crisis Support 🆘</h3>
+  <p>Access to professional helplines, crisis resources, and immediate support when you need help most.</p>
+</div>
+
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <h2>Ready to Start Your Healing Journey? 🪴</h2>
+    <p>Find peace, support, and growth with MindEase</p>
+    <div class="cta-buttons">
+      <a href="#" class="cta-button filled">🌟 Start Free Today</a>
+      <a href="#" class="cta-button">🆘</a>
+    </div>
+  </section>
+
+  <!-- Private Journal Modal -->
+<div class="modal" id="journal-modal">
+  <div class="modal-content journal-box">
+    <span class="close-btn" id="close-journal">&times;</span>
+    <h3 class="modal-heading">Vent out what’s on your mind</h3>
+    <textarea class="journal-textarea" rows="8" placeholder="Write freely here..."></textarea>
+  </div>
+</div>
+
+<!-- AI Music Therapy Modal -->
+<div class="modal" id="music-modal">
+  <div class="modal-content music-box">
+    <span class="close-btn" id="close-music">&times;</span>
+    <h3 class="modal-heading">What’s your mood?</h3>
+
+    <div class="mood-selector">
+      <button class="mood-option" data-mood="happy">😊 Happy</button>
+      <button class="mood-option" data-mood="sad">😢 Sad</button>
+      <button class="mood-option" data-mood="anxious">😰 Anxious</button>
+      <button class="mood-option" data-mood="calm">😌 Calm</button>
+      <button class="mood-option" data-mood="confused">😕 Confused</button>
+      <button class="mood-option" data-mood="lazy">😴 Lazy</button>
+    </div>
+
+    <button id="generate-playlist" class="mood-button">Generate Playlist 🎶</button>
+
+    <div id="playlist-output" class="playlist-box"></div>
+  </div>
+</div>
+
+
+
+<!-- Wellness Blog Modal -->
+<div class="modal" id="blog-modal">
+  <div class="modal-content blog-box">
+    <span class="close-btn" id="close-blog">&times;</span>
+    <h3 class="modal-heading">Explore Wellness Blogs 🌿</h3>
+    <ul class="blog-list">
+      <li><a href="https://www.mindful.org/" target="_blank">Mindful – Live More Mindfully</a></li>
+      <li><a href="https://www.psychologytoday.com/intl/blog" target="_blank">Psychology Today – Blog Directory</a></li>
+      <li><a href="https://www.headspace.com/articles" target="_blank">Headspace – Articles on Mindfulness & Self-Care</a></li>
+      <li><a href="https://tinybuddha.com/blog-posts/" target="_blank">Tiny Buddha – Wisdom & Happiness</a></li>
+      <li><a href="https://www.verywellmind.com/self-improvement-4157210" target="_blank">Verywell Mind – Mental Wellness & Self-Improvement</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Crisis Support Modal -->
+<div class="modal" id="crisis-modal">
+  <div class="modal-content crisis-box">
+    <span class="close-btn" id="close-crisis">&times;</span>
+    <h3 class="modal-heading">Crisis Helplines 🆘</h3>
+    <ul class="crisis-list">
+      <li><strong>iCall (Mental Health Support - India):</strong> 9152987821 (9am – 9pm daily)</li>
+      <li><strong>AASRA (24/7 Suicide Prevention):</strong> +91-9820466726</li>
+      <li><strong>Snehi (Psychological Support - Delhi):</strong> +91-9582208181</li>
+      <li><strongi>Vandrevala Foundation Helpline:</strong> 1860 266 2345 or 1800 233 3330</li>
+      <li><strong>Childline (India - Under 18):</strong> 1098</li>
+      <li><strong>Emergency Number:</strong> 112 (India Nationwide)</li>
+    </ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
